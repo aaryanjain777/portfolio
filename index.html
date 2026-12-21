@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aaryan Jain — Developer & Builder Portfolio. Projects, skills, and contact." />
+  <title>Aaryan Jain | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>aaryan.dev</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#opensource" class="nav-link">Open Source</a>
+        <a href="#contact" class="nav-link nav-contact">Contact</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme" title="Switch theme">
+          <span class="theme-icon" id="themeIcon">☀️</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-badge">
+        <span class="pulse" aria-hidden="true"></span>
+        Available for hackathons &amp; internships
+      </div>
+      <h1 class="hero-title">
+        Hi, I’m <span class="gradient-text">Aaryan Jain</span>.<br />
+        I build fast, thoughtful web &amp; AI products.
+      </h1>
+      <p class="hero-subtitle">
+        A developer focused on turning ideas into clean, working software—from rapid hackathon prototypes to polished full-stack web apps.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+      </div>
+
+      <div class="hero-stats" aria-label="Highlights">
+        <div class="stat-card">
+          <span class="stat-value">10+</span>
+          <span class="stat-label">Projects Shipped</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">Full-Stack</span>
+          <span class="stat-label">Web &amp; AI Focus</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">Fast</span>
+          <span class="stat-label">Idea to Demo</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section container" id="about">
+      <div class="section-header">
+        <span class="section-tag">01 / About</span>
+        <h2 class="section-title">Building with clarity &amp; speed</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I enjoy taking ambiguous problems and shipping intuitive, reliable interfaces. Whether it’s designing clean semantic HTML and responsive CSS layouts or integrating APIs and AI workflows, I care about both the craft under the hood and the experience on screen.
+          </p>
+          <p>
+            Currently exploring modern web engineering, AI-assisted development workflows, and building tools that solve real everyday problems.
+          </p>
+        </div>
+        <aside class="about-card">
+          <h3>Quick Facts</h3>
+          <ul class="fact-list">
+            <li><span>Focus:</span> Frontend, Full-Stack &amp; AI Apps</li>
+            <li><span>Stack:</span> HTML, CSS, JS, React, Node, Python</li>
+            <li><span>Deployment:</span> Vercel &amp; GitHub</li>
+            <li><span>Mindset:</span> Ship fast, iterate with feedback</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section container" id="skills">
+      <div class="section-header">
+        <span class="section-tag">02 / Skills</span>
+        <h2 class="section-title">Tools &amp; Technologies</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <h3>Core Web</h3>
+          <p>Semantic structure, responsive layouts, and interactive browser logic.</p>
+          <div class="tag-group">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3 / Grid / Flex</span>
+            <span class="tag">JavaScript (ES6+)</span>
+            <span class="tag">Accessibility</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <h3>Frameworks &amp; Backend</h3>
+          <p>Component-driven UIs, REST APIs, and database-backed applications.</p>
+          <div class="tag-group">
+            <span class="tag">React / Next.js</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Python</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <h3>Workflow &amp; Deployment</h3>
+          <p>Version control, AI-assisted engineering, and zero-downtime hosting.</p>
+          <div class="tag-group">
+            <span class="tag">Git &amp; GitHub</span>
+            <span class="tag">Vercel</span>
+            <span class="tag">Cursor / AI Tools</span>
+            <span class="tag">REST APIs</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section container" id="projects">
+      <div class="section-header projects-header">
+        <div>
+          <span class="section-tag">03 / Projects</span>
+          <h2 class="section-title">Selected Work</h2>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="ai">AI</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <article class="project-card" data-category="web">
+          <div class="project-top">
+            <span class="project-type">Open Source / Git</span>
+            <div class="project-links">
+              <a href="https://github.com/aaryanjain777/tips" target="_blank" rel="noopener noreferrer" aria-label="git-tips Fork Repository">Fork ↗</a>
+              &nbsp;·&nbsp;
+              <a href="https://github.com/S-AI-Final-Projects-SMRU/tips/pulls?q=is%3Apr+is%3Amerged" target="_blank" rel="noopener noreferrer" aria-label="Merged Pull Requests">Merged PRs ↗</a>
+            </div>
+          </div>
+          <h3>git-tips</h3>
+          <p>
+            Forked from <code>S-AI-Final-Projects-SMRU/tips</code>. A curated collection of practical Git commands and workflows with automated README builds and merged upstream pull requests.
+          </p>
+          <div class="tag-group">
+            <span class="tag">Git</span>
+            <span class="tag">Open Source</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ai web">
+          <div class="project-top">
+            <span class="project-type">AI / Web App</span>
+            <div class="project-links">
+              <a href="https://github.com/aaryanjain777" target="_blank" rel="noopener noreferrer" aria-label="RescueReach GitHub">GitHub ↗</a>
+            </div>
+          </div>
+          <h3>RescueReach</h3>
+          <p>
+            Emergency response and coordination web platform built to connect people in need with nearby responders in real time.
+          </p>
+          <div class="tag-group">
+            <span class="tag">HTML/CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">APIs</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <div class="project-top">
+            <span class="project-type">Productivity Tool</span>
+            <div class="project-links">
+              <a href="https://github.com/aaryanjain777" target="_blank" rel="noopener noreferrer" aria-label="Hourly Worth GitHub">GitHub ↗</a>
+            </div>
+          </div>
+          <h3>Hourly Worth</h3>
+          <p>
+            A clean calculator and decision tool that translates purchases and tasks into hours of your real working time.
+          </p>
+          <div class="tag-group">
+            <span class="tag">Responsive UI</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Vercel</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Open-Source Contributions Section -->
+    <section class="section container" id="opensource">
+      <div class="section-header">
+        <span class="section-tag">OPEN-SOURCE CONTRIBUTIONS</span>
+        <h2 class="section-title">10 Merged PRs — git-tips</h2>
+        <p class="opensource-desc">
+          Contributed reproducible Git examples, Python <code>check.py</code> verification suites, and saved <code>results.json</code> evidence to
+          <a href="https://github.com/S-AI-Final-Projects-SMRU/tips/pulls?q=is%3Apr+is%3Amerged" target="_blank" rel="noopener noreferrer">
+            <code>S-AI-Final-Projects-SMRU/tips</code>
+          </a>.
+        </p>
+      </div>
+
+      <div class="pr-filter-bar" role="group" aria-label="Filter merged pull requests">
+        <button class="pr-filter-btn active" data-pr-filter="all">All (10)</button>
+        <button class="pr-filter-btn" data-pr-filter="commands">Commands &amp; State (5)</button>
+        <button class="pr-filter-btn" data-pr-filter="recovery">Recovery &amp; Errors (2)</button>
+        <button class="pr-filter-btn" data-pr-filter="remotes">Remotes, Paths &amp; Tests (3)</button>
+      </div>
+
+      <div class="pr-grid" id="prGrid">
+        <a class="pr-card" data-pr-category="commands" href="https://github.com/S-AI-Final-Projects-SMRU/tips/pull/11" target="_blank" rel="noopener noreferrer">
+          <div class="pr-top">
+            <span class="pr-id">PR #11</span>
+            <span class="pr-badge">MERGED</span>
+          </div>
+          <h3>R11-T001: Make <code>git request-pull</code> example reproducible</h3>
+          <p>Built a local bare repo fixture via <code>file://</code> URL and verified summary output, diffstat, and clean working tree (<code>PASS</code>).</p>
+        </a>
+
+        <a class="pr-card" data-pr-category="commands" href="https://github.com/S-AI-Final-Projects-SMRU/tips/pull/12" target="_blank" rel="noopener noreferrer">
+          <div class="pr-top">
+            <span class="pr-id">PR #12</span>
+            <span class="pr-badge">MERGED</span>
+          </div>
+          <h3>R11-T002: Show Git state transition for <code>git archive</code></h3>
+          <p>Documented before/after state proving refs, ancestry, and index stay unchanged while creating <code>main.zip</code> (<code>PASS</code>).</p>
+        </a>
+
+        <a class="pr-card" data-pr-category="recovery" href="https://github.com/S-AI-Final-Projects-SMRU/tips/pull/13" target="_blank" rel="noopener noreferrer">
+          <div class="pr-top">
+            <span class="pr-id">PR #13</span>
+            <span class="pr-badge">MERGED</span>
+          </div>
+          <h3>R11-T003: Teach recovery for <code>git gc --prune=now --aggressive</code></h3>
+          <p>Verified commit/tree recovery via reflog before pruning and confirmed behavior after <code>reflog expire</code> (<code>PASS</code>).</p>
+        </a>
+
+        <a class="pr-card" data-pr-category="remotes" href="https://github.com/S-AI-Final-Projects-SMRU/tips/pull/14" target="_blank" rel="noopener noreferrer">
+          <div class="pr-top">
+            <span class="pr-id">PR #14</span>
+            <span class="pr-badge">MERGED</span>
+          </div>
+          <h3>R11-T004: Clarify branch &amp; remote behavior for shallow clone</h3>
+          <p>Tested <code>--depth 1</code> cloning to verify default branch checkout, commit count, absent topic branch, and unchanged remote refs (<code>PASS</code>).</p>
+        </a>
+
+        <a class="pr-card" data-pr-category="remotes" href="https://github.com/S-AI-Final-Projects-SMRU/tips/pull/15" target="_blank" rel="noopener noreferrer">
+          <div class="pr-top">
+            <span class="pr-id">PR #15</span>
+            <span class="pr-badge">MERGED</span>
+          </div>
+          <h3>R11-T005: Handle paths &amp; quoting for <code>git ls-remote</code></h3>
+          <p>Verified spaced paths and quoting safety, confirming unquoted space fails with exit code 128 and quoted form lists refs cleanly (<code>PASS</code>).</p>
+        </a>
+
+        <a class="pr-card" data-pr-category="commands" href="https://github.com/S-AI-Final-Projects-SMRU/tips/pull/16" target="_blank" rel="noopener noreferrer">
+          <div class="pr-top">
+            <span class="pr-id">PR #16</span>
+            <span class="pr-badge">MERGED</span>
+          </div>
+          <h3>R11-T006: Compare <code>--color-words</code> and <code>--word-diff=plain</code></h3>
+          <p>Added a side-by-side comparison table, generator doc check, and verified both diff modes are strictly read-only (<code>PASS</code>).</p>
+        </a>
+
+        <a class="pr-card" data-pr-category="recovery" href="https://github.com/S-AI-Final-Projects-SMRU/tips/pull/17" target="_blank" rel="noopener noreferrer">
+          <div class="pr-top">
+            <span class="pr-id">PR #17</span>
+            <span class="pr-badge">MERGED</span>
+          </div>
+          <h3>R11-T007: Explain unborn <code>HEAD</code> failure for <code>git diff HEAD</code></h3>
+          <p>Added a troubleshooting example for freshly initialized repos with no commits yet, documenting the unborn <code>HEAD</code> invalid revision error.</p>
+        </a>
+
+        <a class="pr-card" data-pr-category="remotes" href="https://github.com/S-AI-Final-Projects-SMRU/tips/pull/18" target="_blank" rel="noopener noreferrer">
+          <div class="pr-top">
+            <span class="pr-id">PR #18</span>
+            <span class="pr-badge">MERGED</span>
+          </div>
+          <h3>R11-T008: Executable guide test — List ignored files</h3>
+          <p>Added <code>tests/guides/test_list_ignored_files.py</code> to test <code>git check-ignore *</code> in an isolated repo with <code>.gitignore</code> and ignored entries.</p>
+        </a>
+
+        <a class="pr-card" data-pr-category="commands" href="https://github.com/S-AI-Final-Projects-SMRU/tips/pull/19" target="_blank" rel="noopener noreferrer">
+          <div class="pr-top">
+            <span class="pr-id">PR #19</span>
+            <span class="pr-badge">MERGED</span>
+          </div>
+          <h3>R11-T009: Explicit setup — Show a Git logical variable</h3>
+          <p>Updated <code>git var -l | &lt;variable&gt;</code> docs with an explicit precondition checklist, minimal setup example, and regenerated <code>README.md</code>.</p>
+        </a>
+
+        <a class="pr-card" data-pr-category="commands" href="https://github.com/S-AI-Final-Projects-SMRU/tips/pull/20" target="_blank" rel="noopener noreferrer">
+          <div class="pr-top">
+            <span class="pr-id">PR #20</span>
+            <span class="pr-badge">MERGED</span>
+          </div>
+          <h3>R11-T010: Prediction &amp; verification — Unset global config entry</h3>
+          <p>Added a worked exercise for <code>git config --global --unset</code> using an isolated <code>GIT_CONFIG_GLOBAL</code> file plus automated <code>check.py</code>.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section container" id="contact">
+      <div class="contact-box">
+        <span class="section-tag">04 / Contact</span>
+        <h2 class="section-title">Let’s build something together</h2>
+        <p class="contact-desc">
+          Have a hackathon team, project idea, or opportunity? Reach out directly—I’d love to connect.
+        </p>
+        <div class="contact-actions">
+          <a href="mailto:hello@example.com" class="btn btn-primary">Email Me</a>
+          <a href="https://github.com/aaryanjain777" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>&copy; <span id="year"></span> Aaryan Jain. Built with semantic HTML, modern CSS &amp; Vanilla JS.</p>
+    <a href="#top" class="back-to-top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
